@@ -1,8 +1,8 @@
-# Problem Definition
-## 1.Need Statement:
+#1 Problem Definition
+## 1.1 Need Statement:
 To build a automata toy which should continuously perform or animate on user input,and should be under dimensions of 1cubic feet and under weight of 1kg,it should run until user gives the input or is satisfied, and it should be reliable and have low maintainance,it should not cost more than 3000.
 
-## Question and answer
+##1.2 Question and answer
 |SI NO.|QUESTIONS|ANSWER|OBJECTIVE,FUNCTON OR CONSTRAINT|
 |------|---------|------|-------------------------------|
 |1|How much should be the weight of the toy?|Below 1kg|Constraint|
@@ -21,7 +21,7 @@ To build a automata toy which should continuously perform or animate on user inp
 |14| Should it be of less maintainance? | Yes it should be of less maintainance|Objective|
 |15| can variaton speed of the toy be controlled? | yes|Function|
 
-## Basic Survey And Requirements
+##1.3 Basic Survey And Requirements
 |Sl.No | Observation from Surveys | Requirements|
 |----- |--------------------------|-------------|
 |1.| Weight of Machine | It should be easy to carry and transportable
@@ -29,7 +29,7 @@ To build a automata toy which should continuously perform or animate on user inp
 |3.| Cost | Machine should be built with minimum budget
 |5.| Materials to be used | Materials used to build, must be non toxic and light weight
 
-## Identifying Client's Objectives
+##1.4 Identifying Client's Objectives
 
 |Sl.No | Objectives|
 |-- | --|
@@ -40,7 +40,7 @@ To build a automata toy which should continuously perform or animate on user inp
 ### Problem definition 1.1:
 To design a automata toy that is semi automatic portable, user friendly and also attractive.
 
-## Identify Constraints
+##1.5 Identify Constraints
 |SI no|Constraints|
 |-----|-----------|
 |1|Weight of the toy should be under 1 kg|
@@ -52,7 +52,7 @@ To design a automata toy that is semi automatic portable, user friendly and also
 To design a automata toy that is semi automatic portable, user friendly and also attractive. Weight  of the toy should be under 1 kg
 , Dimension should be with 1 cubic feet, performation of toy is 20 seconds and budget should be around 3000rs.
 
-## Establish functions
+##1.6 Establish functions
 
 |SI NO.|FUNCTIONS|
 |------|---------|
